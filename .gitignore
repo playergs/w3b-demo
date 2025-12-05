@@ -1,0 +1,31 @@
+# Binaries
+/bin/
+*.exe
+
+# Env files
+.env
+.env.*.local
+config.local.*
+
+# Logs and temp
+logs/
+*.log
+tmp/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets
+secrets/
+*.pem
+*.key
+
+# Test outputs
+coverage.out
+profile.out
+
+# Swagger (adjust based on your setup)
+/docs/swagger/
+!/docs/docs.go
