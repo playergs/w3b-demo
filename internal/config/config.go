@@ -1,11 +1,17 @@
 package config
 
+import "w3b-demo/internal/infrastructure/logger"
+
 type Config struct {
-	Port uint16 `json:"port"`
+	Ip       string `json:"ip"`
+	Port     string `json:"port"`
+	LogLevel string `json:"log_level"`
 }
 
 func LoadConfig() *Config {
 	return &Config{
-		Port: 8080,
+		Ip:       "0.0.0.0",
+		Port:     "8080",
+		LogLevel: logger.DEBUG,
 	}
 }
